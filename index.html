@@ -64,7 +64,7 @@ h1 em, h2 em { font-weight: 500; }
 .top nav { display: flex; align-items: center; gap: clamp(0.9rem, 2.2vw, 2rem); }
 .top nav a { text-decoration: none; font-family: var(--cond); font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.9rem; padding: 0.4rem 0; background: repeating-linear-gradient(90deg, var(--wax) 0 6px, transparent 6px 10px) 0 100% / 0 2px no-repeat; transition: background-size .35s; }
 .top nav a:hover { background-size: 100% 2px; }
-.top nav a.ring { background: var(--wax); color: var(--ink); padding: 0.55rem 1.05rem; border-radius: 999px; transition: background-color .2s; }
+.top nav a.ring { background: var(--wax); color: var(--ink); padding: 0.55rem 1.05rem; border-radius: 999px; white-space: nowrap; transition: background-color .2s; }
 .top nav a.ring:hover { background: var(--bone); }
 @media (max-width: 860px) { .top nav a:not(.ring) { display: none; } }
 
